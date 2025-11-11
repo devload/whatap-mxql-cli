@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "whatap-mxql": {
+      "command": "node",
+      "args": [
+        "/Users/devload/whatap/mxqlMCPWork/whatap-mxql-cli/dist/mcp/index.js"
+      ],
+      "description": "WhaTap MXQL Query Executor - Execute MXQL queries on WhaTap monitoring data",
+      "env": {
+        "WHATAP_EMAIL": "devload@whatap.io",
+        "WHATAP_PASSWORD": "Sh583582!23$",
+        "WHATAP_SERVICE_URL": "https://service.whatap.io"
+      }
+    }
+  }
+}
